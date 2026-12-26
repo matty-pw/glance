@@ -132,9 +132,9 @@ maintainer's decisions.
   before any are; security reports through GitHub private vulnerability
   reporting only (no email); the eval mock screen now uses 192.0.2.x.
 - Left for the maintainer: repo URL in the README, acknowledgement time in
-  SECURITY.md, description/topics/social preview, private vulnerability
-  reporting and branch protection on GitHub, logo and demo, name check,
-  first CI run. (Making the repository public: done.)
+  SECURITY.md, description/topics/social preview, branch protection on
+  GitHub, logo and demo, name check, first CI run. (Done: making the
+  repository public, private vulnerability reporting.)
 
 ## Kokoro milestone (resumed 2026-11-17)
 
