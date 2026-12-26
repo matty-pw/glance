@@ -16,7 +16,7 @@ the Apple Silicon reference machine, with synthetic inputs unless noted.
 | M3: follow-ups, `look` vs `talk`, session expiry | **Code done; needs a spoken run through the app** |
 | M4: escalation, managed llama-server pair, DEEP bake-off | **Code done.** DEEP chosen (Qwen3.8-27B, pinned) and measured; FAST-only default, think harder on demand |
 | M5: overlay, settings, model management | **Code done.** Overlay, settings window, models page, personality, visual redesign, screenshot indicator; hands-on checks next |
-| Public release preparation | **Ready, not public.** Licence chosen, log gaps fixed; the rest is the maintainer's checklist (see below) |
+| Public release preparation | **Repo public on GitHub, source only; no official release.** Licence chosen, log gaps fixed; the rest is the maintainer's checklist (see below) |
 | First-launch setup window | **Code done** (2026-11-27); demo and snapshots reviewed; the clean-state run in the signed bundle is below |
 
 ## First-launch setup (2026-11-27)
@@ -99,7 +99,10 @@ VoiceOver on the dots and badges.
 
 ## Public release preparation (2026-11-22)
 
-Prepared only: the repository's visibility, history and licence are the
+Update (2026-12-26): the repository is now public on GitHub. There is no
+official release, and glance is not distributed anywhere else.
+
+As of 2026-11-22, prepared only: the repository's visibility, history and licence are the
 maintainer's decisions.
 - Audit (full report in the gitignored `eval-local/public-audit.md`):
   gitleaks over all history clean; no home paths, tokens or keys; no binary
@@ -131,7 +134,7 @@ maintainer's decisions.
 - Left for the maintainer: repo URL in the README, acknowledgement time in
   SECURITY.md, description/topics/social preview, private vulnerability
   reporting and branch protection on GitHub, logo and demo, name check,
-  first CI run, and making the repository public.
+  first CI run. (Making the repository public: done.)
 
 ## Kokoro milestone (resumed 2026-11-17)
 

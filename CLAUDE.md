@@ -73,9 +73,9 @@ M4 Pro, 48GB.
 - M5's code is done (overlay, settings, models page, personality, screenshot
   indicator), and so is the first-launch setup window, which has had a
   clean-state run in the signed bundle. M5's hands-on checks need me.
-- Public release is prepared, but the repo is not public; the remaining
-  checklist is mine. Distribute no binaries until the misaki dictionary
-  licensing is resolved (`THIRD_PARTY.md`).
+- The repo is public on GitHub, source only: no official release, and not
+  distributed anywhere else. Distribute no binaries until the misaki
+  dictionary licensing is resolved (`THIRD_PARTY.md`).
 - TTS: Kokoro-82M fp32 is the default voice, the macOS system voice is a
   config option and the fallback (`config.toml` `[speech]`). The phonemizer is
   misaki-rs with espeak off; its data-provenance caveat is in `THIRD_PARTY.md`.
