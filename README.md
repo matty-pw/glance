@@ -66,7 +66,7 @@ under "Advanced"):
 **1. Build and open the app**
 
 ```sh
-git clone https://github.com/Matty-PW/glance && cd glance
+git clone https://github.com/matty-pw/glance && cd glance
 brew install llama.cpp                          # provides llama-server
 cargo xtask bundle                              # → target/bundle/Glance.app
 open target/bundle/Glance.app

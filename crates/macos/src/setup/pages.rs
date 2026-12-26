@@ -24,7 +24,7 @@ const TEXT: f64 = 520.0;
 
 /// The README's signing section, opened in the browser only when the user
 /// clicks (glance itself sends nothing).
-const SIGNING_URL: &str = "https://github.com/Matty-PW/glance#keep-permissions-across-rebuilds";
+const SIGNING_URL: &str = "https://github.com/matty-pw/glance#keep-permissions-across-rebuilds";
 
 pub(crate) trait StepPage {
     fn view(&self) -> Retained<NSView>;
