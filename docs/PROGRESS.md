@@ -111,6 +111,10 @@ maintainer's decisions.
   2026-11-22: accepted).
 - RUSTSEC-2026-0592 (`url`, published 2026-11-20) made `cargo audit` and
   `cargo deny` fail: fixed by `url` 2.5.9 (lockfile only).
+- RUSTSEC-2026-0649, -0650 and -0659 (`serde_json`, published 2026-12-06)
+  made `cargo audit` fail in CI: fixed 2026-12-26 by `serde_json` 1.0.157.
+  The yanked `serde` 1.0.229 and `pin-project-lite` 0.2.17 moved to 1.0.230
+  and 0.2.19 at the same time.
 - CI reviewed: one action pinned to a full SHA, read-only token, no
   `pull_request_target`, no secrets or deploy steps; fmt, clippy, tests,
   audit, deny and gitleaks all run. No change needed.
